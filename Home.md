@@ -1,0 +1,15 @@
+### notes
+
+probably spurious __inity__.py in the root of the repo. Will delete it and try to make a PR.
+
+the input file names in the readme don't match the existing files in the `input/` folder. Probably left over from previous versions.
+
+`view.py` is probably `pynetviewer.py` from the repo with same name.
+
+### todo
+
+understand how to add bnoc as a dependency to binetvis.
+Options:
+* use git-related tools.
+* Create a Makefile target to correctly clone the repo in the version used.
+* Pig-mode: add the needed files from bnoc repo to the ml-net-gui repo. bnoc repo has ~250kB if removed `.git` and `img/`.
