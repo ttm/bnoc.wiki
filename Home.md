@@ -2,9 +2,9 @@
 
 probably spurious __inity__.py in the root of the repo. https://github.com/alanvalejo/bnoc/pull/1 should be approved by Alan or reacted upon with a reason to maintain the file.
 
-the input file names in the readme don't match the existing files in the `input/` folder. Probably left over from previous versions.
+the input file names in the readme don't match the existing files in the `input/` folder. Probably left over from previous versions. Corrected them in the PR.
 
-`view.py` is probably `pynetviewer.py` from the repo with same name. Such file is not pushed with executable mode, which can be another dummy PR.
+`view.py` is probably `pynetviewer.py` from the repo with same name (also corrected in the PR). Such file is not pushed with executable mode, which can be another dummy PR for this other repo.
 
 ### todo
 
