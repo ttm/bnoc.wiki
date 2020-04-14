@@ -1,3 +1,10 @@
+### guidelines
+
+create the issues in the main repo (e.g. Alan's).
+Create branch in a forked repo, and create the PR to the main repo.
+If the issues are created in the forked repo (as I did by mistake),
+we cannot reference the issue in the PR.
+
 ### notes
 
 probably spurious __inity__.py in the root of the repo. https://github.com/alanvalejo/bnoc/pull/1 should be approved by Alan or reacted upon with a reason to maintain the file.
