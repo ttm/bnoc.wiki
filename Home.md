@@ -1,3 +1,7 @@
+### context
+
+Alan and I are contributing on code. We agreed to to things on github, the workflow is under adjustments, thus these preliminary notes page.
+
 ### guidelines
 
 create the issues in the main repo (e.g. Alan's).
