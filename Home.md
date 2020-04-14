@@ -13,3 +13,4 @@ Options:
 * use git-related tools.
 * Create a Makefile target to correctly clone the repo in the version used.
 * Pig-mode: add the needed files from bnoc repo to the ml-net-gui repo. bnoc repo has ~250kB if removed `.git` and `img/`.
+* Best, chosen for now, release it on PyPI: https://github.com/ttm/bnoc/issues/2
